@@ -1,0 +1,6 @@
+crewai[tools]==1.15.16
+google-genai
+streamlit
+pytest
+python-dotenv
+pydantic
